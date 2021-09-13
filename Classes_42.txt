@@ -1,0 +1,42 @@
+Ambulance
+Animal
+Axe
+Computer keyboard  
+Computer monitor
+Computer mouse
+Desk
+Digital clock
+Door
+Door handle
+Fast food
+Filing cabinet
+Fire hydrant
+Footwear
+Furniture
+Gas stove
+Grinder
+Hammer
+Handgun
+Headphones
+Houseplant
+Human face
+Human mouth
+Man
+Stairs
+Woman
+Kitchen appliance
+Light bulb
+Light switch
+Microphone
+Power plugs and sockets
+Printer
+Remote control
+Rifle
+Scissors
+Shotgun
+Tablet computer
+Television
+Vehicle registration plate
+Waste container
+Weapon
+Pothole

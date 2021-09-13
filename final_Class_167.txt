@@ -1,0 +1,167 @@
+Aircraft
+Alarm clock
+Ambulance
+Animal
+Ant
+Apple
+Axe
+Backpack
+Ball
+Balloon
+Banana
+Band-aid
+Barrel
+Baseball bat
+Bat
+Bathtub
+Beaker
+Bed
+Bee
+Bicycle
+Bicycle helmet
+Billboard
+Billiard table
+Bird
+Blender
+Boat
+Book
+Bookcase
+Bottle
+Bowl
+Box
+Bread
+Briefcase
+Building
+Bus
+Cabinetry
+Cake
+Calculator
+Camera
+Candle
+Car
+Carrot
+Castle
+Cat
+Cattle
+Ceiling fan
+Chainsaw
+Chair
+Chest of drawers
+Chicken
+Clock
+Coconut
+Coffee cup
+Coffee table
+Computer keyboard
+Computer monitor
+Computer mouse
+Cricket ball
+Crocodile
+Cucumber
+Cutting board
+Desk
+Digital clock
+Dog
+Door
+Door handle
+Doughnut
+Drawer
+Duck
+Egg
+Fast food
+Filing cabinet
+Fire hydrant
+Flower
+Flowerpot
+Food
+Football
+Footwear
+Fork
+Fruit
+Furniture
+Gas stove
+Golf ball
+Grape
+Grinder
+Hair dryer
+Hammer
+Hamster
+Handbag
+Handgun
+Headphones
+Helicopter
+Helmet
+House
+Houseplant
+Human face
+Human mouth
+Man
+Person
+Stairs
+Woman
+Ice cream
+Jug
+Kitchen appliance
+Kitchen knife
+Kite
+Knife
+Ladder
+Laptop
+Light bulb
+Light switch
+Medical equipment
+Microphone
+Microwave oven
+Mirror
+Mixer
+Mobile phone
+Monkey
+Motorcycle
+Oven
+Pen
+Pillow
+Plant
+Plate
+Power plugs and sockets
+Printer
+Refrigerator
+Remote control
+Rifle
+Ruler
+Sandal
+Scissors
+Shotgun
+Snake
+Stop sign
+Suitcase
+Table
+Tablet computer
+Taxi
+Tea
+Telephone
+Television
+Tennis ball
+Tennis racket
+Tent
+Tire
+Toaster
+Toilet
+Toilet paper
+Toothbrush
+Torch
+Traffic light
+Traffic sign
+Train
+Tree
+Truck
+Umbrella
+Vehicle
+Vehicle registration plate
+Wall clock
+Washing machine
+Waste container
+Weapon
+Wheelchair
+Wine glass
+Wrench
+Pothole
